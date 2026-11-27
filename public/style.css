@@ -1257,3 +1257,48 @@
                 .contact-text{ overflow-wrap: anywhere; font-size: .95rem; }
                 .cockroach-stamp{ position: relative; right: auto; bottom: auto; display: block; width: max-content; margin: 24px auto 0; }
         }
+
+/* ---------- polish pass ---------- */
+html{ background: #ffddaf; min-height: 100%; }
+body{ min-height: 100vh; }
+
+.origin-intro,
+.manifesto-intro{ text-align: center; }
+.manifesto-intro{ color: #d9c3a5; }
+
+/* stamp sits under the closing line instead of on top of it */
+.cockroach-stamp{
+    position: relative;
+    right: auto;
+    bottom: auto;
+    display: block;
+    width: max-content;
+    margin: 32px auto 8px;
+}
+
+/* protests page */
+.protest-page{ max-width: 980px; margin: 0 auto; padding: 72px 24px 64px; }
+.hero-card{ max-width: 100%; }
+.hero-title{ font-size: clamp(28px, 6vw, 48px); line-height: 1.1; }
+.protest-section-title{ font-size: 1.4rem; }
+.protest-card{ min-height: 0; padding: 22px 26px; }
+.protest-card-header{ align-items: center; }
+.protest-event-meta{ display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.protest-event-meta div{ margin-top: 0; }
+.protest-status{ margin-top: 0; }
+
+@media (max-width: 768px){
+    .origin-intro,
+    .manifesto-intro{ font-size: .95rem; letter-spacing: .05em; margin-bottom: 2.5rem; }
+    .protest-page{ padding: 72px 16px 48px; }
+    .hero-card{ display: block; padding: 24px 18px; box-shadow: 8px 8px 0 var(--color-orange); }
+    .hero-subtitle{ font-size: 13px; }
+    .protest-card{ padding: 18px; box-shadow: 6px 6px 0 var(--color-shadow); }
+    .protest-card-header{ flex-direction: column; align-items: flex-start; gap: 12px; }
+    .protest-event-title{ font-size: 19px; }
+    .protest-event-meta{ flex-direction: row; flex-wrap: wrap; align-items: center; text-align: left; gap: 8px 10px; }
+    .poster-date{ white-space: nowrap; }
+    .manifesto-point{ gap: 1rem; padding: 1.4rem 0; }
+    .manifesto-number{ font-size: 1.5rem; }
+    .manifesto-text{ font-size: .95rem; line-height: 1.6; letter-spacing: 0; }
+}
