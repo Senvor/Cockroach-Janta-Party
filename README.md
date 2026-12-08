@@ -90,6 +90,7 @@ Cockroach-Janta-Party/
 │   ├── script.js      # typewriter titles, stamp, easter egg
 │   └── assets/        # logo, cockroach art, founder photo
 ├── screenshots/       # README screenshots
+├── LICENSE
 └── .github/workflows/pages.yml  # deploy to GitHub Pages
 ```
 
