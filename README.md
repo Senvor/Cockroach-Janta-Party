@@ -25,6 +25,10 @@ It's two pages:
 - **Home** (`index.html`) - the landing section, origin story, manifesto and contact info
 - **Protests** (`protest.html`) - the list of protests with dates, times, places and status
 
+## Why I Built It
+
+I wanted to start something, then this movement started and I supported it too, so I built this to show my support.
+
 ## Features
 
 - **Paper-style design** inspired by the original website, with poster cards, a scrolling ribbon and a "Certified Cockroach" stamp
@@ -50,7 +54,7 @@ It's two pages:
   <i>The protests page.</i>
 </div>
 
-## How to Use
+## How to Use It
 
 1. Open the live preview
 2. Use **Origin**, **Manifesto** and **Contact** in the top bar to jump around
@@ -98,10 +102,6 @@ Cockroach-Janta-Party/
 
 Instead of feeling like a modern website, I tried making it feel more papery and aesthetic.
 
-## Why I Built It
-
-I wanted to start something, then this movement started and I supported it too, so I built this to show my support.
-
 ## What I Learned
 
 - Advanced CSS layouts
@@ -117,4 +117,4 @@ All trademarks, logos, names, and references belong to their respective owners.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](LICENSE). You're free to use, modify, and share it, as long as the original copyright notice is kept.
