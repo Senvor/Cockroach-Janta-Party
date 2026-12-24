@@ -8,7 +8,7 @@ A satirical political movement website archive inspired by the rapid rise of the
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B4TE3MN1G/Senvor/Cockroach-Janta-Party)
 
-**[Live Preview](https://cockroachjantaparty.senvor.dev/)**
+**[Website](https://cockroachjantaparty.senvor.dev/)**
 
 <a href="https://cockroachjantaparty.senvor.dev/"><img src="screenshots/hero-section.png" alt="CJP landing page" width="800" /></a>
 
