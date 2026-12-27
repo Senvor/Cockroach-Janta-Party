@@ -116,10 +116,6 @@ Cockroach-Janta-Party/
 - Visual storytelling through UI
 - Some JavaScript
 
-## AI Usage
-
-<!-- TODO: one or two lines on how you used AI here -->
-
 ## Disclaimer
 
 This project is an archive of the original CJP (Cockroach Janta Party) members and actions.
