@@ -18,12 +18,11 @@ A satirical political movement website archive inspired by the rapid rise of the
 
 ## What is it?
 
-This is a fan-made archive site for the Cockroach Janta Party. It tells the story of how the movement started, shows its manifesto, lists its on-the-ground protests and links out to the official site, petition and socials.
+This is a fan-made archive site for the Cockroach Janta Party. It tells the story of how the movement started, shows its manifesto, lists its on-the-ground protests and links out to the official site, the petition and the socials.
 
-It's two pages:
+It's two pages. **Home** (`index.html`) has the landing section, the origin story, the manifesto and contact info. **Protests** (`protest.html`) lists the protests with dates, times, places and status.
 
-- **Home** (`index.html`) - the landing section, origin story, manifesto and contact info
-- **Protests** (`protest.html`) - the list of protests with dates, times, places and status
+Instead of making it feel like a modern website, I tried to make it feel papery and aesthetic.
 
 ## Why I Built It
 
@@ -31,14 +30,14 @@ I wanted to start something, then this movement started and I supported it too, 
 
 ## Features
 
-- **Paper-style design** inspired by the original website, with poster cards, a scrolling ribbon and a "Certified Cockroach" stamp
-- **Three chapters**: Origination (a timeline from 15 May 2026), Manifesto (5 points) and Contact
-- **Typewriter titles** - the chapter labels type themselves out when you scroll to them
-- **Stamp animation** on the manifesto that shows up once it's in view
-- **Protests page** with 7 completed protests across Pune, Lucknow, Amritsar, Hyderabad, Bangalore, Jaipur and Delhi
-- **Official links**: join, volunteer, the official site and the petition to sack the education minister
-- **Hidden easter egg** - click the logo 5 times to open a secret "Cockroach Dossier"
-- **Responsive** layout for phones
+- **Paper-style design** inspired by the original website, with poster cards, a scrolling ribbon and a "Certified Cockroach" stamp.
+- **Three chapters**: Origination (a timeline from 15 May 2026), Manifesto (5 points) and Contact.
+- **Typewriter titles**: the chapter labels type themselves out when you scroll to them.
+- **Stamp animation** on the manifesto that shows up once it's in view.
+- **Protests page** with 7 completed protests across Pune, Lucknow, Amritsar, Hyderabad, Bangalore, Jaipur and Delhi.
+- **Official links** to join, volunteer, the official site and the petition to sack the education minister.
+- **Hidden easter egg**: click the logo 5 times to open a secret "Cockroach Dossier".
+- **Responsive** layout for phones.
 
 <div align="center">
   <img src="screenshots/origin-board.png" alt="Origination timeline posters" width="800" />
@@ -54,7 +53,7 @@ I wanted to start something, then this movement started and I supported it too, 
   <i>The protests page.</i>
 </div>
 
-## How to Use It
+## How to use
 
 1. Open the live preview
 2. Use **Origin**, **Manifesto** and **Contact** in the top bar to jump around
@@ -63,25 +62,37 @@ I wanted to start something, then this movement started and I supported it too, 
 
 ## Getting Started
 
-It's plain HTML, CSS and JavaScript, so there's nothing to install.
+### Dependencies
+
+- A modern browser (Chrome, Firefox, Edge or Safari)
+- That's it. It's plain HTML, CSS and JavaScript, so there's nothing to install.
+
+### Installing
 
 ```
 git clone https://github.com/Senvor/Cockroach-Janta-Party.git
 cd Cockroach-Janta-Party
 ```
 
-Then open `public/index.html` in your browser.
+There's no build step and no packages.
 
-## How it's hosted
+### Running it
 
-GitHub Pages, deployed by a GitHub Actions workflow that publishes the `public/` folder on every push to `main`, at [cockroachjantaparty.senvor.dev](https://cockroachjantaparty.senvor.dev/).
+- The quickest way is the live preview at https://cockroachjantaparty.senvor.dev/
+- To run it locally, open `public/index.html` in your browser.
+
+## Help
+
+- Typewriter titles or the stamp not showing? Scroll the section into view, they only play once you get there.
+- Page looks broken? Make sure you opened `public/index.html` from inside the `public/` folder, so the styles and images load.
+- Can't find the dossier? Click the logo 5 times in a row.
 
 ## Tech Stack
 
 - **HTML** - the two pages
 - **CSS** - the papery look, poster cards, ribbon and animations
 - **JavaScript** - typewriter titles, the stamp animation and the easter egg
-- **GitHub Pages + GitHub Actions** - hosting and deploys
+- **GitHub Pages + GitHub Actions** - hosting at [cockroachjantaparty.senvor.dev](https://cockroachjantaparty.senvor.dev/), with a workflow that publishes the `public/` folder on every push to `main`
 
 ## Project Structure
 
@@ -98,16 +109,16 @@ Cockroach-Janta-Party/
 └── .github/workflows/pages.yml  # deploy to GitHub Pages
 ```
 
-## Design Philosophy
-
-Instead of feeling like a modern website, I tried making it feel more papery and aesthetic.
-
 ## What I Learned
 
 - Advanced CSS layouts
 - Responsive design techniques
 - Visual storytelling through UI
 - Some JavaScript
+
+## AI Usage
+
+<!-- TODO: one or two lines on how you used AI here -->
 
 ## Disclaimer
 
