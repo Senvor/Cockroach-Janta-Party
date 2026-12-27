@@ -18,11 +18,11 @@ A satirical political movement website archive inspired by the rapid rise of the
 
 ## What is it?
 
-This is a fan-made archive site for the Cockroach Janta Party. It tells the story of how the movement started, shows its manifesto, lists its on-the-ground protests and links out to the official site, the petition and the socials.
+This is a fan-made Archive site for the Cockroach Janta Party. It tells the story of how the movement started, shows its manifesto, lists its on-the-ground protests and links out to the official site, the petition and the socials.
 
 It's two pages. **Home** (`index.html`) has the landing section, the origin story, the manifesto and contact info. **Protests** (`protest.html`) lists the protests with dates, times, places and status.
 
-Instead of making it feel like a modern website, I tried to make it feel papery and aesthetic.
+Instead of making it feel like a modern website, I tried to make it feel Papery and Aesthetic.
 
 ## Why I Built It
 
@@ -53,7 +53,7 @@ I wanted to start something, then this movement started and I supported it too, 
   <i>The protests page.</i>
 </div>
 
-## How to use
+## How to Use It
 
 1. Open the live preview
 2. Use **Origin**, **Manifesto** and **Contact** in the top bar to jump around
